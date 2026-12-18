@@ -1,0 +1,173 @@
+{
+  "scope": "zero-update diagnostic",
+  "cases": 512,
+  "detours": 16,
+  "held_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      3,
+      7
+    ]
+  ],
+  "seeds": {
+    "731": {
+      "samples": {
+        "summary": {
+          "commands": 2816,
+          "prefix_steps": 6834,
+          "normal_success": 2531,
+          "stall_contexts": 285,
+          "trial_steps": 418310,
+          "trials": 72960,
+          "trial_success": 12724,
+          "tied_best_records": 3232,
+          "held_rows_discarded": 1239
+        },
+        "sizes": [
+          5431,
+          2806,
+          5602
+        ],
+        "fingerprint": "1f6a33e1bd303e2674d66b0a523fe56e08f9f991ed9c1161bc5e62a4fe63a7f1"
+      },
+      "baselines": {
+        "D": {
+          "permanent_all": 449,
+          "temporary_all": 512,
+          "permanent_detour_6": 0,
+          "temporary_detour_4": 16,
+          "temporary_detour_6": 16
+        },
+        "mask": {
+          "permanent_all": 493,
+          "temporary_all": 493,
+          "permanent_detour_6": 12,
+          "temporary_detour_4": 0,
+          "temporary_detour_6": 12
+        },
+        "rules": {
+          "permanent_all": 503,
+          "temporary_all": 503,
+          "permanent_detour_6": 14,
+          "temporary_detour_4": 0,
+          "temporary_detour_6": 14
+        }
+      }
+    },
+    "947": {
+      "samples": {
+        "summary": {
+          "commands": 2816,
+          "prefix_steps": 6822,
+          "normal_success": 2531,
+          "stall_contexts": 285,
+          "trial_steps": 418742,
+          "trials": 72960,
+          "trial_success": 12293,
+          "tied_best_records": 3163,
+          "held_rows_discarded": 1279
+        },
+        "sizes": [
+          5419,
+          2704,
+          5446
+        ],
+        "fingerprint": "a30978cfb61cc22f999dd8717fca913fac8e90c756393dd801e451345f699c7b"
+      },
+      "baselines": {
+        "D": {
+          "permanent_all": 441,
+          "temporary_all": 512,
+          "permanent_detour_6": 0,
+          "temporary_detour_4": 16,
+          "temporary_detour_6": 16
+        },
+        "mask": {
+          "permanent_all": 489,
+          "temporary_all": 489,
+          "permanent_detour_6": 13,
+          "temporary_detour_4": 0,
+          "temporary_detour_6": 13
+        },
+        "rules": {
+          "permanent_all": 499,
+          "temporary_all": 499,
+          "permanent_detour_6": 15,
+          "temporary_detour_4": 0,
+          "temporary_detour_6": 15
+        }
+      }
+    },
+    "1201": {
+      "samples": {
+        "summary": {
+          "commands": 2816,
+          "prefix_steps": 6823,
+          "normal_success": 2526,
+          "stall_contexts": 290,
+          "trial_steps": 427654,
+          "trials": 74240,
+          "trial_success": 11979,
+          "tied_best_records": 3046,
+          "held_rows_discarded": 1346
+        },
+        "sizes": [
+          5402,
+          2469,
+          5481
+        ],
+        "fingerprint": "22646f31703e0777414d313dd4ce0ba50e338abe310170aa60bab411e975f402"
+      },
+      "baselines": {
+        "D": {
+          "permanent_all": 439,
+          "temporary_all": 512,
+          "permanent_detour_6": 0,
+          "temporary_detour_4": 16,
+          "temporary_detour_6": 16
+        },
+        "mask": {
+          "permanent_all": 486,
+          "temporary_all": 486,
+          "permanent_detour_6": 12,
+          "temporary_detour_4": 0,
+          "temporary_detour_6": 12
+        },
+        "rules": {
+          "permanent_all": 498,
+          "temporary_all": 498,
+          "permanent_detour_6": 15,
+          "temporary_detour_4": 0,
+          "temporary_detour_6": 15
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "seed": 731,
+    "balance": "each pool weight 1/3",
+    "group_audit": {
+      "0": {
+        "groups": 176,
+        "max_top_one": 0.7175526799221044,
+        "ambiguous_mass": 0.8106923304017675
+      },
+      "1": {
+        "groups": 578,
+        "max_top_one": 0.9581100715057044,
+        "ambiguous_mass": 0.18435920973613187
+      },
+      "4": {
+        "groups": 1308,
+        "max_top_one": 0.9621496717944016,
+        "ambiguous_mass": 0.14000926594369573
+      }
+    }
+  },
+  {
+    "seed": 947,
+    "balance": "each pool weight 1/3",
+    "group_audit": {
+      "0": {
+        "groups": 176,
+        "max_top_one": 0.729210640951734,
+        "ambiguous_mass": 0.8080292020764251
+      },
+      "1": {
+        "groups": 575,
+        "max_top_one": 0.9523591315414541,
+        "ambiguous_mass": 0.17371170457931007
+      },
+      "4": {
+        "groups": 1288,
+        "max_top_one": 0.9561159829228904,
+        "ambiguous_mass": 0.131472142484106
+      }
+    }
+  },
+  {
+    "seed": 1201,
+    "balance": "each pool weight 1/3",
+    "group_audit": {
+      "0": {
+        "groups": 176,
+        "max_top_one": 0.7016014916773158,
+        "ambiguous_mass": 0.8268167058121386
+      },
+      "1": {
+        "groups": 579,
+        "max_top_one": 0.9452511267430029,
+        "ambiguous_mass": 0.2094622103503132
+      },
+      "4": {
+        "groups": 1277,
+        "max_top_one": 0.9483027970479194,
+        "ambiguous_mass": 0.1672722048973781
+      }
+    }
+  }
+]

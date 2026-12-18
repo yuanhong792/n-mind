@@ -78,3 +78,9 @@
 - 规则基线在合成域接近满分——rule/神经分开计量的必要性实锤；CLI 演示保留全部错误样例。
 - 修复真 bug：load_lm 缺 eval()（重载即漂移 buffer）；tokenizer UNK 被 decode 静默丢弃。
 - 测试 92 项全绿（+test_language_m5.py 10 项）。
+
+## 2026-12-18　INTENT 系列实验
+
+[总览与离线复核](./intent/README.md) · [01 目标动作监督](./intent/intent01/N-MIND_INTENT-01.md) · [02 失败与重试](./intent/intent02/N-MIND_INTENT-02.md) · [02B 记忆与纠错](./intent/intent02b/N-MIND_INTENT-02B.md)
+
+独立 4×4 网格实验。01 完成 768 次参数更新，02 与 02B 均为零训练。冻结网络搭配外部规则的成绩单独列出。

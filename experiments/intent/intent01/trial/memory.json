@@ -1,0 +1,611 @@
+{
+  "scope": "external, hand-coded action filter on fixed D weights. NOT neural learning",
+  "trials": [
+    {
+      "seed": 731,
+      "stall_mask": false,
+      "avoid_reverse": false,
+      "six_step_hits": {
+        "all": 1344,
+        "need_detour": 0,
+        "three_still_possible": 1344
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 731,
+      "stall_mask": false,
+      "avoid_reverse": true,
+      "six_step_hits": {
+        "all": 1344,
+        "need_detour": 0,
+        "three_still_possible": 1344
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 731,
+      "stall_mask": true,
+      "avoid_reverse": false,
+      "six_step_hits": {
+        "all": 1482,
+        "need_detour": 36,
+        "three_still_possible": 1446
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 731,
+      "stall_mask": true,
+      "avoid_reverse": true,
+      "six_step_hits": {
+        "all": 1510,
+        "need_detour": 43,
+        "three_still_possible": 1467
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 947,
+      "stall_mask": false,
+      "avoid_reverse": false,
+      "six_step_hits": {
+        "all": 1344,
+        "need_detour": 0,
+        "three_still_possible": 1344
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 947,
+      "stall_mask": false,
+      "avoid_reverse": true,
+      "six_step_hits": {
+        "all": 1344,
+        "need_detour": 0,
+        "three_still_possible": 1344
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 947,
+      "stall_mask": true,
+      "avoid_reverse": false,
+      "six_step_hits": {
+        "all": 1475,
+        "need_detour": 39,
+        "three_still_possible": 1436
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 947,
+      "stall_mask": true,
+      "avoid_reverse": true,
+      "six_step_hits": {
+        "all": 1508,
+        "need_detour": 45,
+        "three_still_possible": 1463
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 1201,
+      "stall_mask": false,
+      "avoid_reverse": false,
+      "six_step_hits": {
+        "all": 1344,
+        "need_detour": 0,
+        "three_still_possible": 1344
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 1201,
+      "stall_mask": false,
+      "avoid_reverse": true,
+      "six_step_hits": {
+        "all": 1344,
+        "need_detour": 0,
+        "three_still_possible": 1344
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "seed": 1201,
+      "stall_mask": true,
+      "avoid_reverse": false,
+      "six_step_hits": {
+        "all": 1472,
+        "need_detour": 36,
+        "three_still_possible": 1436
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          2,
+          2,
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 1201,
+      "stall_mask": true,
+      "avoid_reverse": true,
+      "six_step_hits": {
+        "all": 1501,
+        "need_detour": 46,
+        "three_still_possible": 1455
+      },
+      "example": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        [
+          2,
+          2,
+          0,
+          2,
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "updates": 0,
+  "denominators": {
+    "all": 1536,
+    "need_detour": 48,
+    "three_still_possible": 1488
+  }
+}

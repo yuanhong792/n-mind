@@ -1,0 +1,28 @@
+{
+  "id": "NM-INTENT-01-768",
+  "seeds": [
+    731,
+    947,
+    1201
+  ],
+  "arms": "ABCD",
+  "deadline_s": 180,
+  "step_limit": 768,
+  "steps_per_group": 64,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "CPU_threads": 1,
+  "input_hash": {
+    "probe.py": "6e4298a72cc7e48cd786b290ee49aac786db3e4230533bebd3a9cccc76f36f4f",
+    "prereg.md": "87d0c45e3ececf1f92826a6057c6376441468a615392822d70c2d69ffe2c03ab",
+    "run.py": "60bfa0b3562e7be05551edb4238837113647f53b67641b4d10418a816699f720"
+  },
+  "preflight": {
+    "checks": 48,
+    "max_derivative_error": 1.6251021361934903e-11,
+    "updates": 0,
+    "held_count": 64,
+    "n_paths": 46080,
+    "initial_weights_unchanged": true
+  }
+}

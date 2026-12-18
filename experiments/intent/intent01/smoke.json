@@ -1,0 +1,33 @@
+{
+  "scope": "development smoke test only; NOT a trained N-MIND result",
+  "network_seed": 1951,
+  "parameters": 1492,
+  "updates": 0,
+  "weights_unchanged": true,
+  "path_count": 46080,
+  "eligible_pairs": 176,
+  "held_pairs": 64,
+  "conflicting_goal_pairs": 8,
+  "untrained_probe": {
+    "progress_first": 34,
+    "reach_within_three": 5,
+    "reach_within_six": 5,
+    "switched": 1,
+    "paired_both_progress": 1
+  },
+  "untrained_without_goal": {
+    "progress_first": 30,
+    "reach_within_three": 2,
+    "reach_within_six": 2,
+    "switched": 0,
+    "paired_both_progress": 0
+  },
+  "scorer_only_positive_control": {
+    "progress_first": 64,
+    "reach_within_three": 64,
+    "reach_within_six": 64,
+    "switched": 8,
+    "paired_both_progress": 8
+  },
+  "numpy_version": "2.3.5"
+}

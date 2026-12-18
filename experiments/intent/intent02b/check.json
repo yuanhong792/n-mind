@@ -1,0 +1,16 @@
+{
+  "direct_delay3": {
+    "ambiguous_cases": 96,
+    "ambiguous_correct": 48,
+    "certain_cases": 96,
+    "certain_correct": 95
+  },
+  "disjoint_answers": true,
+  "episodes": 352,
+  "event_rows": 1056,
+  "identical_last_four": true,
+  "rollouts": 2304,
+  "twin_cases": 64,
+  "twin_pairs": 32,
+  "updates": 0
+}

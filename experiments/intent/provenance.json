@@ -1,0 +1,18 @@
+{
+  "01": {
+    "source_package": "N-MIND_INTENT-01.zip",
+    "source_sha256": "7ae869e8f1ca449fdd6140674792e4cc6ed50b80ddf8319097276141dd268113",
+    "original_files": 28,
+    "original_ledger_sha256": "1f39560c0d851acacbc6b6dd0aeb9e5840df636396eaace919bed0a0f2a34a5f"
+  },
+  "02": {
+    "source_package": "N-MIND_INTENT-02.zip",
+    "source_sha256": "62693b8b607815dde7da2f7a8cee93fbadb45e9c906e0ad8d8c13460a957bba2",
+    "original_files": 20
+  },
+  "02B": {
+    "source_package": "N-MIND_INTENT-02B.zip",
+    "source_sha256": "e7136405d91d706a08b68669dd617c869322693b207c9be12fb1a1168d128e2c",
+    "original_files": 22
+  }
+}
