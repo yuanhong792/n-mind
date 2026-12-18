@@ -14,5 +14,15 @@
     "source_package": "N-MIND_INTENT-02B.zip",
     "source_sha256": "e7136405d91d706a08b68669dd617c869322693b207c9be12fb1a1168d128e2c",
     "original_files": 22
+  },
+  "03A": {
+    "source_package": "N-MIND_INTENT-03A.zip",
+    "source_sha256": "4328a1de97e278c23204adaa937235c71038efbf9b54d570fdb8877cbbacba73",
+    "original_files": 28
+  },
+  "03B": {
+    "source_package": "N-MIND_INTENT-03B.zip",
+    "source_sha256": "782891fe472b40731f84ab72727121192b6e3d362e0a4ec1d70a5ccf8261b740",
+    "original_files": 34
   }
 }

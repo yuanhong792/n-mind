@@ -1,0 +1,249 @@
+{
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "rows": [
+    {
+      "array_bytes": 80,
+      "median_us": 2.073,
+      "memory_median_us": 0.22,
+      "mode": "A",
+      "n": 4,
+      "p95_us": 3.516,
+      "per_repeat": 740,
+      "slot_bytes": 0
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 3.526,
+      "memory_median_us": 1.153,
+      "mode": "B",
+      "n": 4,
+      "p95_us": 6.124,
+      "per_repeat": 740,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 112,
+      "median_us": 4.537,
+      "memory_median_us": 1.922,
+      "mode": "C",
+      "n": 4,
+      "p95_us": 11.66,
+      "per_repeat": 740,
+      "slot_bytes": 32
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 3.67,
+      "memory_median_us": 0.801,
+      "mode": "D",
+      "n": 4,
+      "p95_us": 9.925,
+      "per_repeat": 740,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 3.916,
+      "memory_median_us": 1.442,
+      "mode": "E",
+      "n": 4,
+      "p95_us": 8.474,
+      "per_repeat": 740,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 112,
+      "median_us": 4.026,
+      "memory_median_us": 1.032,
+      "mode": "D16",
+      "n": 4,
+      "p95_us": 10.876,
+      "per_repeat": 740,
+      "slot_bytes": 32
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 4.127,
+      "memory_median_us": 1.502,
+      "mode": "F16",
+      "n": 4,
+      "p95_us": 9.706,
+      "per_repeat": 740,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 3.766,
+      "memory_median_us": 1.381,
+      "mode": "Fn",
+      "n": 4,
+      "p95_us": 6.521,
+      "per_repeat": 740,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 80,
+      "median_us": 3.836,
+      "memory_median_us": 0.211,
+      "mode": "A",
+      "n": 8,
+      "p95_us": 7.191,
+      "per_repeat": 1505,
+      "slot_bytes": 0
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 5.508,
+      "memory_median_us": 1.161,
+      "mode": "B",
+      "n": 8,
+      "p95_us": 9.867,
+      "per_repeat": 1505,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 112,
+      "median_us": 6.9,
+      "memory_median_us": 2.194,
+      "mode": "C",
+      "n": 8,
+      "p95_us": 15.796,
+      "per_repeat": 1505,
+      "slot_bytes": 32
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 5.929,
+      "memory_median_us": 0.822,
+      "mode": "D",
+      "n": 8,
+      "p95_us": 16.791,
+      "per_repeat": 1505,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 6.079,
+      "memory_median_us": 1.553,
+      "mode": "E",
+      "n": 8,
+      "p95_us": 11.629,
+      "per_repeat": 1505,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 112,
+      "median_us": 6.771,
+      "memory_median_us": 1.132,
+      "mode": "D16",
+      "n": 8,
+      "p95_us": 24.724,
+      "per_repeat": 1505,
+      "slot_bytes": 32
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 6.39,
+      "memory_median_us": 1.593,
+      "mode": "F16",
+      "n": 8,
+      "p95_us": 15.111,
+      "per_repeat": 1505,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 5.989,
+      "memory_median_us": 1.472,
+      "mode": "Fn",
+      "n": 8,
+      "p95_us": 12.095,
+      "per_repeat": 1505,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 80,
+      "median_us": 9.044,
+      "memory_median_us": 0.22,
+      "mode": "A",
+      "n": 16,
+      "p95_us": 16.572,
+      "per_repeat": 3209,
+      "slot_bytes": 0
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 10.847,
+      "memory_median_us": 1.222,
+      "mode": "B",
+      "n": 16,
+      "p95_us": 21.549,
+      "per_repeat": 3209,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 112,
+      "median_us": 13.13,
+      "memory_median_us": 2.533,
+      "mode": "C",
+      "n": 16,
+      "p95_us": 34.079,
+      "per_repeat": 3209,
+      "slot_bytes": 32
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 11.958,
+      "memory_median_us": 0.901,
+      "mode": "D",
+      "n": 16,
+      "p95_us": 29.612,
+      "per_repeat": 3209,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 11.407,
+      "memory_median_us": 1.663,
+      "mode": "E",
+      "n": 16,
+      "p95_us": 22.271,
+      "per_repeat": 3209,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 112,
+      "median_us": 13.921,
+      "memory_median_us": 1.362,
+      "mode": "D16",
+      "n": 16,
+      "p95_us": 49.749,
+      "per_repeat": 3209,
+      "slot_bytes": 32
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 12.228,
+      "memory_median_us": 1.733,
+      "mode": "F16",
+      "n": 16,
+      "p95_us": 29.869,
+      "per_repeat": 3209,
+      "slot_bytes": 8
+    },
+    {
+      "array_bytes": 88,
+      "median_us": 12.168,
+      "memory_median_us": 1.722,
+      "mode": "Fn",
+      "n": 16,
+      "p95_us": 29.889,
+      "per_repeat": 3209,
+      "slot_bytes": 8
+    }
+  ],
+  "source": "balanced policy traces, extra XYX, runs 4 and 7; fixed attempted edge for writes",
+  "timing": "perf_counter_ns; 3 repeats; 64 map pairs per size; same replay inputs; no planner memoization"
+}

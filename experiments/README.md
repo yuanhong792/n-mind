@@ -83,4 +83,6 @@
 
 [总览与离线复核](./intent/README.md) · [01 目标动作监督](./intent/intent01/N-MIND_INTENT-01.md) · [02 失败与重试](./intent/intent02/N-MIND_INTENT-02.md) · [02B 记忆与纠错](./intent/intent02b/N-MIND_INTENT-02B.md)
 
-独立 4×4 网格实验。01 完成 768 次参数更新，02 与 02B 均为零训练。冻结网络搭配外部规则的成绩单独列出。
+[03A 记忆内容与期限](./intent/intent03a/N-MIND_INTENT-03A.md) · [03B 自适应记忆寿命](./intent/intent03b/N-MIND_INTENT-03B.md)
+
+01 完成 768 次参数更新，02 至 03B 均为零训练。03A、03B 在 4×4 网格上复用冻结网络，在更大网格上使用程序规划器。

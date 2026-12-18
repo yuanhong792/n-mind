@@ -1,0 +1,15 @@
+{
+  "actions": 2105582,
+  "independent_replay": true,
+  "main_episodes": 221184,
+  "neural_updates": 0,
+  "paired_cold_starts": 24576,
+  "sources": {
+    "1201_D.npz": "610872057e4af6ab2452d2a7a96339618692efa6afcb6a768f8b22e587d813fd",
+    "731_D.npz": "fff4af7f80d5f2c6b0d4d03c552951406516f0852fae2021b23e669675766b8c",
+    "947_D.npz": "975c07cfefc8e5dc9334fb3178d318f8530d9a0cbbac9ae5723c6aa2a664fcf7",
+    "intent01.json": "02884385f6f9eedd153c2897801e677af32d21b2b07e7ebb4a3f7a685a9ac064"
+  },
+  "unchanged": true,
+  "world_pairs": 384
+}

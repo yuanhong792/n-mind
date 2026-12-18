@@ -1,0 +1,14 @@
+{
+  "additional_protocol": "3b3a363e18cd0302212df304b6b64f01c8e6d69ccc0891813374ed8e4ca2dd55",
+  "date": "2026-12-18",
+  "numpy": "2.3.5",
+  "old_files": {
+    "engine.py": "3d54f8194c560bec70f8d023cd4e219ea8ca696129627b0c876a01aa42762597",
+    "extra_worlds.csv": "a42e46fb6d4fec8e981750c1ca5abc8603298753e58b45d597713589977deadd",
+    "verify.py": "fa8af6457fda0e058703dacd0779d38f4583a829f56c9abb045c771514e2c438",
+    "worlds.csv": "19faad58190d6baeeea9dae0e0e452fdd7b11599d249009bda00be158e7125da"
+  },
+  "overlap_exact_world_pair_start_goal": 0,
+  "predecessor": "N-MIND_INTENT-03A",
+  "python": "3.12.16"
+}
