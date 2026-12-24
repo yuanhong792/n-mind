@@ -86,3 +86,9 @@
 [03A 记忆内容与期限](./intent/intent03a/N-MIND_INTENT-03A.md) · [03B 自适应记忆寿命](./intent/intent03b/N-MIND_INTENT-03B.md)
 
 01 完成 768 次参数更新，02 至 03B 均为零训练。03A、03B 在 4×4 网格上复用冻结网络，在更大网格上使用程序规划器。
+
+## 2026-12-24　JEPA 中文关系与连续状态更新
+
+[两轮总览与复核](./jepa/README.md) · [01 实体关系与顺序](./jepa/01_binding/README.md) · [02 逐句记忆与读取干预](./jepa/02_state/README.md) · [计数汇总](./jepa/results.json)
+
+使用同一批留出搭配检验地点匹配与次序反转，另用 512 个三人故事测试 32 次更新。详细结果按模型、数据和随机种子分开列出。运行 `python -B experiments/jepa/verify_all.py` 可从仓库根目录离线复核，不更新神经权重。

@@ -1,0 +1,8 @@
+{
+ "phase":"Exploratory, after the primary experiment. Fit fresh models.",
+ "literal":"甲投奔乙 means that A moves to B's current city exactly once, without following B later.",
+ "data":"Half of minibatches are transfer stories, one such action per story, the rest are ordinary 3- and 6-sentence stories. One final supervised question per item. No intermediate targets.",
+ "arms":["indirect", "no_read"], "steps":600, "batch":64, "seed":82132, "eval_seed":81732,
+ "test":"1200 paired stories. Swap the order of one visit and the host's own move; require answers for both people and the bystander in both stories. Second test changes a state no longer mentioned in the suffix. Counterfactual history intervention and read-gate removal at inference.",
+ "max_parameters":26305, "independent_training":true
+}

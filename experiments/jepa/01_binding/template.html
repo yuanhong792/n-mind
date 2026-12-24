@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小张现在在哪？ · JEPA 中文关系实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#17363b;font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;line-height:1.7;font-size:16px}main{max-width:1070px;padding:32px 32px 56px;margin:auto}
+header,section{border-bottom:1px solid #c6d3ce;padding:26px 0 32px}header{padding-top:0}
+.brand,.top,.actions,.readout,nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.brand{font:600 12px/2 Consolas,monospace;letter-spacing:1.6px;color:#146960}.brand span:first-child:before{content:"";display:inline-block;width:11px;height:11px;background:#117b70;margin-right:10px;border-radius:50%}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4.5vw,49px);letter-spacing:-1.5px;margin:19px 0 4px;line-height:1.3}h2{font-size:23px;line-height:1.5;margin:0 0 9px}h3{font-size:16px}p{max-width:900px}.sub{font-size:17px;color:#496268}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:26px;background:#113e41;color:white;border-radius:14px;overflow:hidden}
+.summary article{padding:19px 24px 21px;border-right:1px solid #386064}.summary article:last-child{border:0}.summary b{font:600 clamp(32px,4vw,49px)/1.25 Arial,sans-serif;letter-spacing:-1.2px;display:block;margin:3px 0;color:#9feace}.summary article:last-child b{color:#ffbc8d}.summary small{color:#c4d8d7}.muted,small{font-size:13px;color:#526a70}.muted{margin-top:10px}.num{font:600 14px/1 monospace;color:#0c7669;margin-right:12px}button,select,textarea{font:inherit;color:inherit;background:#fff;border:1px solid #b8c9c5;border-radius:7px}button,select{cursor:pointer;padding:7px 12px;font-size:14px;line-height:1.45}button:hover{border-color:#157368}button[aria-pressed=true],.primary{color:white;background:#14685f;border-color:#14685f}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #57baa5;outline-offset:2px}
+nav{justify-content:flex-start;gap:7px;margin:18px 0 13px}.panel{background:white;border:1px solid #d9e0dc;border-radius:12px;padding:17px 20px;display:flex;flex-direction:column}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.readout{margin-top:auto;border-top:1px solid #e0e7e4;padding-top:13px}.answer b{font-size:22px;margin-left:8px}.ok,.bad{border-radius:5px;padding:3px 9px;font-size:13px;display:inline-block;font-weight:600}.ok{color:#126456;background:#dcf5e9}.bad{color:#9a401b;background:#ffebdc}.story{font-size:16px;line-height:1.95;letter-spacing:.15px;padding:10px 0 16px}.story span{display:inline-block}.story strong{display:block}.story mark{background:#ffebc7;color:#583409;border-radius:4px}.actions{justify-content:flex-start;margin-top:12px;gap:10px}.actions small{margin-left:auto}label{font-size:14px}.pairNote{font-size:14px;margin-top:15px;color:#425d63}details{margin-top:17px}summary{cursor:pointer;font-weight:600;color:#126459}textarea{margin:11px 0 0;width:100%;display:block;resize:vertical;padding:11px}#customOut{font-size:15px;font-weight:bold}
+.tablebox{overflow-x:auto;margin-top:14px;border:1px solid #dbe2df;background:white;border-radius:10px}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px;text-align:right}th,td{padding:11px 13px;border-bottom:1px solid #e3e9e6}tbody th,thead th:first-child{text-align:left}thead{color:#51666b;background:#edf1ee}td{font-variant-numeric:tabular-nums}.chosen{background:#dff2eb;color:#125d54;font-weight:700}.rule{color:#5e6a67}tr:last-child>*{border-bottom:none}.find{display:grid;grid-template-columns:1fr 1fr;gap:24px}article p{font-size:15px;margin-top:6px;color:#3f585e}footer{padding-top:17px;font-size:13px;color:#52696a}
+@media(max-width:680px){main{padding:18px 16px 40px}.grid,.find{grid-template-columns:1fr}.summary{grid-template-columns:1fr}.summary article{border-right:0;border-bottom:1px solid #386064;display:grid;grid-template-columns:1fr auto;align-items:center;padding:12px 16px}.summary b{grid-column:2;grid-row:1/3}.summary small{grid-column:1;font-size:12px}.brand{font-size:11px;gap:2px}.sub{font-size:15px}.top{gap:4px}.actions small{margin-left:0}.panel{padding:14px 15px}h2{font-size:20px}.story{font-size:15px}th,td{padding:9px}.find{gap:16px}}
+@media print{body{background:white}section,.summary{break-inside:avoid}details,.actions,nav{display:none}.summary{print-color-adjust:exact}main{padding:0}}
+</style>
+<main>
+<header>
+<div class="brand"><span>JEPA &nbsp;/&nbsp; 中文微型实验</span><span>2026.12.24 &nbsp;·&nbsp; CPU</span></div>
+<h1>小张现在在哪？</h1>
+<p class="sub">模型能分清“去了”和“想去”。当同一个人接连去了两个地方，它很少能按先后顺序正确改答。</p>
+<div class="summary">
+<article>互换两个人的地点<b>100%</b><small>6,000 / 6,000 对</small></article>
+<article>区分行动和意愿<b>99.95%</b><small>5,997 / 6,000 对</small></article>
+<article>颠倒两次移动的顺序<b>0.10%</b><small>3 / 2,985 对 · 六句补测</small></article>
+</div>
+<p class="muted">仅用 JEPA 式表征损失训练，测试搭配全部留出。每对须两题都答对。相同题集由 5 个随机初始模型分别作答，计数含重复评测。</p>
+</header>
+<section>
+<div class="top"><h2><span class="num">01</span>对照两段故事</h2>
+<label>随机种子 &nbsp;<select id="seed" aria-label="选择模型的随机种子"><option>11</option><option>23</option><option>37</option><option>53</option><option>71</option></select></label></div>
+<p class="muted">这里用训练后保存的权重在浏览器本地计算。黄色标出改动的句子，标准答案只用于核对。</p>
+<nav aria-label="测试类别" id="tabs"><button>交换地点</button><button>去了与想去</button><button>两次移动 · 六句</button><button>两次移动 · 九句</button></nav>
+<div class="grid" id="stories" aria-live="polite"></div>
+<div class="actions"><button id="back">上一对</button><button id="next">下一对</button><small id="index"></small></div>
+<p id="why" class="pairNote"></p>
+<details><summary>改写故事，用同一模型重测</summary>
+<p class="muted">每句六个字，句号分隔。可用“人名住在城市”“城市住着人名”“人名去了城市”“人名想去城市”。末句用“人名现在在哪？”的格式。只预测城市，不自动判分。</p>
+<p class="muted" id="vocab"></p>
+<textarea rows="4" id="custom" aria-label="输入六字句故事"></textarea>
+<div class="actions"><button class="primary" id="test">计算预测</button><button id="reset">载入左侧故事</button><span id="customOut" role="status"></span></div>
+</details>
+<noscript>浏览器需启用 JavaScript 才能运行本地模型。完整结果见下表。</noscript>
+</section>
+<section>
+<h2><span class="num">02</span>五组训练与一条手写规则</h2>
+<p>前两列考查三句和六句故事。九句故事中，每个人有两轮后续事件，其中 597 题的被问者确实移动了两次。</p>
+<div class="tablebox"><table><thead><tr><th>模型或规则</th><th>地点互换 · 成对</th><th>行动与意愿 · 成对</th><th>九句 · 单题</th><th>移动两次 · 单题</th><th>六句倒序 · 成对</th></tr></thead>
+<tbody>@ROWS@</tbody></table></div>
+<p class="muted">每个模型的前三列各 1,200 个样本，后两列各 597 个。第四列是第三列的子集。六句倒序为训练后追加的对照。规则仅计算一次。模型数值为 5 个初始化结果的均值。</p>
+<p style="margin-top:14px">在普通城市预测上加入 JEPA 后，“行动与意愿”提高了 1.12 个百分点，但只有 3 个种子提高。连续两次实际移动时，5 个种子都下降。这批结果不足以说明联合训练普遍更好。</p>
+</section>
+<section>
+<h2><span class="num">03</span>实验能说明什么</h2>
+<div class="find">
+<article><h3>学到的是限定格式下的匹配</h3><p>24 个人名与 24 个城市组成 576 种搭配。训练覆盖 432 种，另外 144 种从所有训练陈述和目标中排除。姓名和地名都见过。这项测试不涉及新词、自由对话或其他关系。</p></article>
+<article><h3>单次更新可以靠简单规则答对</h3><p>训练时每人最多实际移动一次。只要取所问人物第一次“去了”的地点，否则取初始地点，前两列就能全对。九句测试中，表征模型先移动后表达意愿的 603 题全对，真正移动两次的题仅答对 48.24%。</p></article>
+<article><h3>目标句由程序提供</h3><p>从随机权重学习，不用外部模型。编码器按两个汉字切词，以问题对所有句子做一次注意力汇总，预测目标句的向量。目标由已知世界状态合成，含正确城市。仅表征组在 24 个候选句中选距离最近者。</p></article>
+<article><h3>时间信息很有限</h3><p>模型只学一个句序偏置，每道题都重新读取全文。六句补测排除了长度增加这一项解释，但仍改变了同一人物的事件次数。实验没有验证内部是否维护持续更新的记忆，也没有改动 N-MIND。</p></article>
+</div>
+</section>
+<footer>独立实验 &nbsp; · &nbsp; 26,305 个可训练参数（仅表征） &nbsp; · &nbsp; 每次 600 步 × 64 条 &nbsp; · &nbsp; 所有推理均在本地完成</footer>
+</main>
+<script>
+const payload=@WEIGHTS@, words=@WORDS@, pairs=@EXAMPLES@;
+const el=id=>document.getElementById(id);
+let state=2,n=0,weights;
+const buttons=[...document.querySelectorAll('#tabs button')];
+function load(){
+  weights=Object.fromEntries(Object.entries(payload[el('seed').value]).map(([k,v])=>[k,new Float32Array(Uint8Array.from(atob(v),c=>c.charCodeAt(0)).buffer)]));
+}
+function mul(x,w){
+  const y=new Float64Array(w.length/x.length);
+  for(let i=0;i<x.length;i++)for(let j=0;j<y.length;j++)y[j]+=x[i]*w[i*y.length+j];
+  return y;
+}
+function infer(text){
+  const lines=text.trim().replace(/\s/g,'').replace(/？$/,'').split('。');
+  if(lines.length<2||lines.length>32||lines.some(s=>s.length!==6))throw Error('请写 1 至 31 个六字陈述，末尾加六字问题。');
+  const vecs=lines.map((s,i)=>{
+    const ids=[0,2,4].map(k=>words.indexOf(s.slice(k,k+2)));
+    if(ids.includes(-1))throw Error('有词不在词表中，请核对人名、城市和句式。');
+    const [a,b,c]=ids;
+    if(i===lines.length-1){
+      if(a>=24||b!==52||c!==53)throw Error('末句请写成“小张现在在哪？”的形式。');
+    }else if(!((a<24&&[48,50,51].includes(b)&&c>=24&&c<48)||(a>=24&&a<48&&b===49&&c<24)))throw Error('请按给定句式写陈述。');
+    const v=new Float64Array(96);
+    ids.forEach((id,k)=>v.set(weights.E.subarray(32*id,32*(id+1)),32*k));
+    return v;
+  });
+  const q=mul(vecs.pop(),weights.Q);
+  const logit=vecs.map((x,i)=>mul(x,weights.K).reduce((t,a,j)=>t+a*q[j],0)/Math.sqrt(32)+i*weights.r[0]);
+  const att=logit.map(v=>Math.exp(v-Math.max(...logit))),sum=att.reduce((a,b)=>a+b);
+  const pool=new Float64Array(96);
+  vecs.forEach((x,i)=>x.forEach((v,j)=>pool[j]+=v*att[i]/sum));
+  const z=mul(mul(pool,weights.A).map(Math.tanh),weights.B);
+  let best=Infinity,city;
+  for(let i=24;i<48;i++){
+    let dist=0;
+    for(let j=0;j<32;j++)dist+=(z[64+j]-weights.ema[32*i+j])**2;
+    if(dist<best){best=dist;city=words[i];}
+  }
+  return city;
+}
+function render(){
+  buttons.forEach((e,i)=>e.setAttribute('aria-pressed',String(i===state)));
+  const data=pairs[state][n],stories=data.map(d=>d[0].split('。'));
+  el('stories').innerHTML=data.map(([t,gold],i)=>{
+    const ans=infer(t);
+    const lines=stories[i].slice(0,-1).map((v,j)=>'<span>'+(v===stories[1-i][j]?v:'<mark>'+v+'</mark>')+'。</span>').join('');
+    return '<article class="panel"><h3>故事 '+(i?'B':'A')+'</h3><div class="story">'+lines+'<strong>'+stories[i].at(-1)+'</strong></div><div class="readout"><div class="answer">模型答<b>'+ans+'</b></div><small>标准答案 '+gold+'</small><span class="'+(ans===gold?'ok':'bad')+'">'+(ans===gold?'答对':'答错')+'</span></div></article>';
+  }).join('');
+  el('index').textContent='题对 '+(n+1)+' / 32 · 取自该项测试的前 32 对';
+  el('why').textContent=['两个人的地点互换了。模型要跟着所问的人改变答案。','“想去”只表示意愿。按这里的规则，它不会改变人物所在的城市。','六句中同一个人去了两个城市。只有两次都选择最后到达的城市，这对题才算答对。','同一对移动保留全部九句话。对照六句版本可以观察额外干扰句的影响。'][state];
+}
+function reset(){el('custom').value=pairs[state][n][0][0];el('customOut').textContent=''}
+el('vocab').textContent='人名有'+words.slice(0,24).join('、')+'。城市有'+words.slice(24,48).join('、')+'。';
+buttons.forEach((b,i)=>b.onclick=()=>{state=i;n=0;render()});
+el('back').onclick=()=>{n=(n+31)%32;render()};
+el('next').onclick=()=>{n=(n+1)%32;render()};
+el('seed').onchange=()=>{load();render();el('customOut').textContent=''};
+el('reset').onclick=reset;
+el('custom').oninput=()=>el('customOut').textContent='';
+el('test').onclick=()=>{try{el('customOut').textContent='模型预测为'+infer(el('custom').value)}catch(e){el('customOut').textContent=e.message}};
+load();render();reset();
+</script></html>

@@ -2,6 +2,12 @@
 
 > 状态标记：✅ 已验收（有 JSON 证据）｜🔶 部分完成｜⬜ 未开始。验收以 `results/` 与 `experiments/` 的真实 JSON 为准。
 
+## 独立实验进度 · 2026-12-24
+
+- [x] [JEPA 中文实验 01](./experiments/jepa/01_binding/README.md) 完成实体匹配、未见组合与事件顺序对照，保留连续移动失败案例。
+- [x] [JEPA 中文实验 02](./experiments/jepa/02_state/README.md) 完成逐句状态更新、存档恢复、无地名动作的读取干预及容量测试。
+- [ ] 正式系统尚未集成上述机制。开放中文和持续学习仍待各自的独立验证。此处记录不改变 M1 至 M7 的验收状态。
+
 ## M0 环境与骨架 ✅
 
 - [x] 目录骨架、`pyproject.toml`（src 布局、`nmind` 入口、pytest 配置）

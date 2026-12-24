@@ -1,0 +1,13 @@
+{
+  "description": "Independent Chinese person-location update experiment. V1 uses whole-text query-conditioned attention. V2 has an input-independent query time, a learned write gate and a fixed 32x32 state updated by a delta rule.",
+  "max_parameters": 26305,
+  "training_seeds": [11,23,37,53,71],
+  "arms": ["v1_original","v1_repeat","state_original","state_repeat","sum_repeat","wrong_repeat","untrained"],
+  "steps":600, "batch":64, "width":32,"hidden":120,"eta":0.004,
+  "base_stream":"Original 38400 examples exactly. Repeated stream reuses the original data, replacing the final sentence of each 6-sentence item with a further event for the first updated person. The two events are real moves; half the queries target that person. Changes only the 6-sentence half. Group-preserving shuffled-city control.",
+  "readout":"EMA full-state sentence MSE; retrieve the nearest of 24 candidate cities; one supervised final query per training item.",
+  "decision":"Descriptive capacity for state_repeat: each seed >= 90% both-correct on each 6/9 move-order test, >= 90% of states with all 3 people correct after 32 additional events, >= 90% restore pair following both alternative continuations at fixed suffix. Compare permutation, untrained and additive controls. State_original is separately measured for transfer with zero change to training data.",
+  "new_stream":{"seed":62713,"stories":512,"extra_events":32,"people":3,"time_points":33},
+  "restore":{"seed":271850,"pairs":512,"suffix_events":16},
+  "predetermined":"Original held tests reused for regression, new tests generated independently with held pairs. No updates or source files used from N-MIND. Frozen final steps only."
+}

@@ -1,0 +1,12 @@
+{
+  "data_seed": 241207, "test_seed": 96027, "seeds": [11,23,37,53,71],
+  "arms": ["ce","ce_jepa","ce_permuted","jepa","permuted"],
+  "steps": 600, "batch": 64, "d": 32, "hidden": 96, "lr": 0.004,
+  "ema": 0.98, "latent_factor": 2.0,
+  "test_stories_per_split": 1200,
+  "primary": ["swap_pair","change_pair","both_orders","long"],
+  "readout": "CE arms: 24-way head. Latent-only arms: nearest EMA encoding of 24 possible state sentences for the queried person.",
+  "split": "24 names x 24 places. Matching group = held out. Exclude every such pair from training statements and targets. Fixed training stream, varied initializations.",
+  "protocol": "Final step only. No early stop. Evaluate both ID and unseen pairs. Randomized target controls shuffle location embeddings within each query-person group in the batch but preserve query person. Inference never uses a gold answer.",
+  "decision": "A descriptive feasibility screen for latent-only JEPA: in each of five initializations on unseen pairs, swap_pair and change_pair >= 0.80 and each at least 0.30 above the latent-only permutation control. For incremental benefit report paired CE differences without assuming superiority."
+}

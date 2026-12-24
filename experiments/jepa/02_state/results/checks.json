@@ -1,0 +1,50 @@
+{
+  "original": {
+    "train_examples": 38400,
+    "unique_train_prompts": 38399,
+    "seen_pairs": 432,
+    "withheld_pairs": 144,
+    "overlap_pairs": 0,
+    "identical_train_test_prompts": 0,
+    "test_prompts_checked": 16800,
+    "permutation_same_location_fraction": 0.11325520833333333,
+    "seed_list": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "device": "CPU",
+    "directional_checks": 33,
+    "max_absolute_error": 8.857246880378256e-11
+  },
+  "repeat": {
+    "train_examples": 38400,
+    "unique_train_prompts": 38399,
+    "seen_pairs": 432,
+    "withheld_pairs": 144,
+    "overlap_pairs": 0,
+    "identical_train_test_prompts": 0,
+    "test_prompts_checked": 16800,
+    "permutation_same_location_fraction": 0.11276041666666667,
+    "seed_list": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "device": "CPU",
+    "directional_checks": 33,
+    "max_absolute_error": 5.6591041531703357e-11
+  },
+  "delta_and_additive_gradients": {
+    "n_checks": 24,
+    "max_error": 2.8772750675087888e-11
+  }
+}

@@ -1,0 +1,1077 @@
+{
+  "primary_screen": true,
+  "trials_per_model": {
+    "held_swap_pair": 1200,
+    "held_change_pair": 1200,
+    "held_query_pair": 1200,
+    "held_both_orders": 1200,
+    "held_long": 1200,
+    "move_twice": 597,
+    "move_then_wish": 603,
+    "order_6_pair": 597,
+    "order_9_pair": 597,
+    "known_swap_pair": 1200,
+    "known_change_pair": 1200,
+    "known_long": 1200
+  },
+  "scores": {
+    "ce": {
+      "held_swap_pair": {
+        "correct": 5944,
+        "n": 6000,
+        "per_seed_correct": [
+          1170,
+          1185,
+          1199,
+          1199,
+          1191
+        ],
+        "mean_pct": 99.06666666666668,
+        "min_pct": 97.5,
+        "max_pct": 99.91666666666667
+      },
+      "held_change_pair": {
+        "correct": 5767,
+        "n": 6000,
+        "per_seed_correct": [
+          1131,
+          1137,
+          1179,
+          1143,
+          1177
+        ],
+        "mean_pct": 96.11666666666666,
+        "min_pct": 94.25,
+        "max_pct": 98.25
+      },
+      "held_query_pair": {
+        "correct": 5945,
+        "n": 6000,
+        "per_seed_correct": [
+          1168,
+          1186,
+          1195,
+          1200,
+          1196
+        ],
+        "mean_pct": 99.08333333333334,
+        "min_pct": 97.33333333333333,
+        "max_pct": 100.0
+      },
+      "held_both_orders": {
+        "correct": 5972,
+        "n": 6000,
+        "per_seed_correct": [
+          1183,
+          1193,
+          1199,
+          1199,
+          1198
+        ],
+        "mean_pct": 99.53333333333333,
+        "min_pct": 98.58333333333333,
+        "max_pct": 99.91666666666667
+      },
+      "held_long": {
+        "correct": 4466,
+        "n": 6000,
+        "per_seed_correct": [
+          880,
+          895,
+          902,
+          866,
+          923
+        ],
+        "mean_pct": 74.43333333333334,
+        "min_pct": 72.16666666666667,
+        "max_pct": 76.91666666666667
+      },
+      "move_twice": {
+        "correct": 1528,
+        "n": 2985,
+        "per_seed_correct": [
+          297,
+          311,
+          301,
+          294,
+          325
+        ],
+        "mean_pct": 51.189279731993295,
+        "min_pct": 49.246231155778894,
+        "max_pct": 54.438860971524285
+      },
+      "move_then_wish": {
+        "correct": 2938,
+        "n": 3015,
+        "per_seed_correct": [
+          583,
+          584,
+          601,
+          572,
+          598
+        ],
+        "mean_pct": 97.44610281923715,
+        "min_pct": 94.85903814262024,
+        "max_pct": 99.66832504145937
+      },
+      "order_6_pair": {
+        "correct": 98,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          22,
+          27,
+          9,
+          40
+        ],
+        "mean_pct": 3.283082077051926,
+        "min_pct": 0.0,
+        "max_pct": 6.700167504187605
+      },
+      "order_9_pair": {
+        "correct": 187,
+        "n": 2985,
+        "per_seed_correct": [
+          1,
+          41,
+          51,
+          15,
+          79
+        ],
+        "mean_pct": 6.264656616415411,
+        "min_pct": 0.16750418760469013,
+        "max_pct": 13.23283082077052
+      },
+      "known_swap_pair": {
+        "correct": 5988,
+        "n": 6000,
+        "per_seed_correct": [
+          1198,
+          1193,
+          1198,
+          1200,
+          1199
+        ],
+        "mean_pct": 99.8,
+        "min_pct": 99.41666666666667,
+        "max_pct": 100.0
+      },
+      "known_change_pair": {
+        "correct": 5922,
+        "n": 6000,
+        "per_seed_correct": [
+          1188,
+          1165,
+          1182,
+          1195,
+          1192
+        ],
+        "mean_pct": 98.69999999999999,
+        "min_pct": 97.08333333333333,
+        "max_pct": 99.58333333333333
+      },
+      "known_long": {
+        "correct": 4649,
+        "n": 6000,
+        "per_seed_correct": [
+          905,
+          930,
+          939,
+          918,
+          957
+        ],
+        "mean_pct": 77.48333333333333,
+        "min_pct": 75.41666666666667,
+        "max_pct": 79.75
+      }
+    },
+    "ce_jepa": {
+      "held_swap_pair": {
+        "correct": 5979,
+        "n": 6000,
+        "per_seed_correct": [
+          1196,
+          1200,
+          1188,
+          1200,
+          1195
+        ],
+        "mean_pct": 99.65,
+        "min_pct": 99.0,
+        "max_pct": 100.0
+      },
+      "held_change_pair": {
+        "correct": 5834,
+        "n": 6000,
+        "per_seed_correct": [
+          1188,
+          1191,
+          1128,
+          1167,
+          1160
+        ],
+        "mean_pct": 97.23333333333333,
+        "min_pct": 94.0,
+        "max_pct": 99.25
+      },
+      "held_query_pair": {
+        "correct": 5973,
+        "n": 6000,
+        "per_seed_correct": [
+          1195,
+          1200,
+          1182,
+          1199,
+          1197
+        ],
+        "mean_pct": 99.55,
+        "min_pct": 98.5,
+        "max_pct": 100.0
+      },
+      "held_both_orders": {
+        "correct": 5986,
+        "n": 6000,
+        "per_seed_correct": [
+          1197,
+          1200,
+          1193,
+          1200,
+          1196
+        ],
+        "mean_pct": 99.76666666666668,
+        "min_pct": 99.41666666666667,
+        "max_pct": 100.0
+      },
+      "held_long": {
+        "correct": 4402,
+        "n": 6000,
+        "per_seed_correct": [
+          887,
+          892,
+          858,
+          874,
+          891
+        ],
+        "mean_pct": 73.36666666666666,
+        "min_pct": 71.5,
+        "max_pct": 74.33333333333333
+      },
+      "move_twice": {
+        "correct": 1450,
+        "n": 2985,
+        "per_seed_correct": [
+          285,
+          294,
+          282,
+          287,
+          302
+        ],
+        "mean_pct": 48.57621440536013,
+        "min_pct": 47.23618090452261,
+        "max_pct": 50.586264656616414
+      },
+      "move_then_wish": {
+        "correct": 2952,
+        "n": 3015,
+        "per_seed_correct": [
+          602,
+          598,
+          576,
+          587,
+          589
+        ],
+        "mean_pct": 97.91044776119404,
+        "min_pct": 95.5223880597015,
+        "max_pct": 99.83416252072969
+      },
+      "order_6_pair": {
+        "correct": 2,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.06700167504187605,
+        "min_pct": 0.0,
+        "max_pct": 0.33500837520938026
+      },
+      "order_9_pair": {
+        "correct": 2,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.06700167504187605,
+        "min_pct": 0.0,
+        "max_pct": 0.33500837520938026
+      },
+      "known_swap_pair": {
+        "correct": 5989,
+        "n": 6000,
+        "per_seed_correct": [
+          1200,
+          1200,
+          1192,
+          1198,
+          1199
+        ],
+        "mean_pct": 99.81666666666666,
+        "min_pct": 99.33333333333333,
+        "max_pct": 100.0
+      },
+      "known_change_pair": {
+        "correct": 5933,
+        "n": 6000,
+        "per_seed_correct": [
+          1199,
+          1200,
+          1160,
+          1191,
+          1183
+        ],
+        "mean_pct": 98.88333333333334,
+        "min_pct": 96.66666666666667,
+        "max_pct": 100.0
+      },
+      "known_long": {
+        "correct": 4491,
+        "n": 6000,
+        "per_seed_correct": [
+          917,
+          896,
+          908,
+          884,
+          886
+        ],
+        "mean_pct": 74.85,
+        "min_pct": 73.66666666666667,
+        "max_pct": 76.41666666666667
+      }
+    },
+    "ce_permuted": {
+      "held_swap_pair": {
+        "correct": 5812,
+        "n": 6000,
+        "per_seed_correct": [
+          1118,
+          1148,
+          1173,
+          1183,
+          1190
+        ],
+        "mean_pct": 96.86666666666667,
+        "min_pct": 93.16666666666667,
+        "max_pct": 99.16666666666667
+      },
+      "held_change_pair": {
+        "correct": 5625,
+        "n": 6000,
+        "per_seed_correct": [
+          1035,
+          1122,
+          1130,
+          1160,
+          1178
+        ],
+        "mean_pct": 93.75000000000001,
+        "min_pct": 86.25,
+        "max_pct": 98.16666666666667
+      },
+      "held_query_pair": {
+        "correct": 5798,
+        "n": 6000,
+        "per_seed_correct": [
+          1117,
+          1140,
+          1178,
+          1175,
+          1188
+        ],
+        "mean_pct": 96.63333333333334,
+        "min_pct": 93.08333333333333,
+        "max_pct": 99.0
+      },
+      "held_both_orders": {
+        "correct": 5904,
+        "n": 6000,
+        "per_seed_correct": [
+          1151,
+          1174,
+          1189,
+          1194,
+          1196
+        ],
+        "mean_pct": 98.4,
+        "min_pct": 95.91666666666667,
+        "max_pct": 99.66666666666667
+      },
+      "held_long": {
+        "correct": 4292,
+        "n": 6000,
+        "per_seed_correct": [
+          804,
+          875,
+          868,
+          887,
+          858
+        ],
+        "mean_pct": 71.53333333333333,
+        "min_pct": 67.0,
+        "max_pct": 73.91666666666667
+      },
+      "move_twice": {
+        "correct": 1414,
+        "n": 2985,
+        "per_seed_correct": [
+          261,
+          300,
+          289,
+          303,
+          261
+        ],
+        "mean_pct": 47.370184254606365,
+        "min_pct": 43.71859296482412,
+        "max_pct": 50.753768844221106
+      },
+      "move_then_wish": {
+        "correct": 2878,
+        "n": 3015,
+        "per_seed_correct": [
+          543,
+          575,
+          579,
+          584,
+          597
+        ],
+        "mean_pct": 95.45605306799337,
+        "min_pct": 90.04975124378109,
+        "max_pct": 99.0049751243781
+      },
+      "order_6_pair": {
+        "correct": 0,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "order_9_pair": {
+        "correct": 2,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "mean_pct": 0.06700167504187605,
+        "min_pct": 0.0,
+        "max_pct": 0.16750418760469013
+      },
+      "known_swap_pair": {
+        "correct": 5992,
+        "n": 6000,
+        "per_seed_correct": [
+          1200,
+          1200,
+          1192,
+          1200,
+          1200
+        ],
+        "mean_pct": 99.86666666666666,
+        "min_pct": 99.33333333333333,
+        "max_pct": 100.0
+      },
+      "known_change_pair": {
+        "correct": 5956,
+        "n": 6000,
+        "per_seed_correct": [
+          1188,
+          1194,
+          1180,
+          1194,
+          1200
+        ],
+        "mean_pct": 99.26666666666667,
+        "min_pct": 98.33333333333333,
+        "max_pct": 100.0
+      },
+      "known_long": {
+        "correct": 4469,
+        "n": 6000,
+        "per_seed_correct": [
+          864,
+          907,
+          914,
+          905,
+          879
+        ],
+        "mean_pct": 74.48333333333333,
+        "min_pct": 72.0,
+        "max_pct": 76.16666666666667
+      }
+    },
+    "jepa": {
+      "held_swap_pair": {
+        "correct": 6000,
+        "n": 6000,
+        "per_seed_correct": [
+          1200,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_change_pair": {
+        "correct": 5997,
+        "n": 6000,
+        "per_seed_correct": [
+          1198,
+          1199,
+          1200,
+          1200,
+          1200
+        ],
+        "mean_pct": 99.95,
+        "min_pct": 99.83333333333333,
+        "max_pct": 100.0
+      },
+      "held_query_pair": {
+        "correct": 6000,
+        "n": 6000,
+        "per_seed_correct": [
+          1200,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_both_orders": {
+        "correct": 6000,
+        "n": 6000,
+        "per_seed_correct": [
+          1200,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_long": {
+        "correct": 4455,
+        "n": 6000,
+        "per_seed_correct": [
+          907,
+          892,
+          890,
+          893,
+          873
+        ],
+        "mean_pct": 74.25,
+        "min_pct": 72.75,
+        "max_pct": 75.58333333333333
+      },
+      "move_twice": {
+        "correct": 1440,
+        "n": 2985,
+        "per_seed_correct": [
+          304,
+          289,
+          287,
+          290,
+          270
+        ],
+        "mean_pct": 48.24120603015075,
+        "min_pct": 45.22613065326633,
+        "max_pct": 50.9212730318258
+      },
+      "move_then_wish": {
+        "correct": 3015,
+        "n": 3015,
+        "per_seed_correct": [
+          603,
+          603,
+          603,
+          603,
+          603
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "order_6_pair": {
+        "correct": 3,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.10050251256281406,
+        "min_pct": 0.0,
+        "max_pct": 0.5025125628140703
+      },
+      "order_9_pair": {
+        "correct": 6,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.20100502512562812,
+        "min_pct": 0.0,
+        "max_pct": 1.0050251256281406
+      },
+      "known_swap_pair": {
+        "correct": 6000,
+        "n": 6000,
+        "per_seed_correct": [
+          1200,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "known_change_pair": {
+        "correct": 5998,
+        "n": 6000,
+        "per_seed_correct": [
+          1198,
+          1200,
+          1200,
+          1200,
+          1200
+        ],
+        "mean_pct": 99.96666666666667,
+        "min_pct": 99.83333333333333,
+        "max_pct": 100.0
+      },
+      "known_long": {
+        "correct": 4528,
+        "n": 6000,
+        "per_seed_correct": [
+          914,
+          920,
+          906,
+          898,
+          890
+        ],
+        "mean_pct": 75.46666666666667,
+        "min_pct": 74.16666666666667,
+        "max_pct": 76.66666666666667
+      }
+    },
+    "permuted": {
+      "held_swap_pair": {
+        "correct": 0,
+        "n": 6000,
+        "per_seed_correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "held_change_pair": {
+        "correct": 0,
+        "n": 6000,
+        "per_seed_correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "held_query_pair": {
+        "correct": 0,
+        "n": 6000,
+        "per_seed_correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "held_both_orders": {
+        "correct": 243,
+        "n": 6000,
+        "per_seed_correct": [
+          44,
+          51,
+          57,
+          49,
+          42
+        ],
+        "mean_pct": 4.05,
+        "min_pct": 3.5,
+        "max_pct": 4.75
+      },
+      "held_long": {
+        "correct": 239,
+        "n": 6000,
+        "per_seed_correct": [
+          51,
+          62,
+          44,
+          44,
+          38
+        ],
+        "mean_pct": 3.9833333333333334,
+        "min_pct": 3.1666666666666665,
+        "max_pct": 5.166666666666667
+      },
+      "move_twice": {
+        "correct": 125,
+        "n": 2985,
+        "per_seed_correct": [
+          27,
+          35,
+          22,
+          23,
+          18
+        ],
+        "mean_pct": 4.187604690117253,
+        "min_pct": 3.0150753768844223,
+        "max_pct": 5.8626465661641545
+      },
+      "move_then_wish": {
+        "correct": 114,
+        "n": 3015,
+        "per_seed_correct": [
+          24,
+          27,
+          22,
+          21,
+          20
+        ],
+        "mean_pct": 3.7810945273631837,
+        "min_pct": 3.316749585406302,
+        "max_pct": 4.477611940298507
+      },
+      "order_6_pair": {
+        "correct": 0,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "order_9_pair": {
+        "correct": 0,
+        "n": 2985,
+        "per_seed_correct": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "known_swap_pair": {
+        "correct": 4,
+        "n": 6000,
+        "per_seed_correct": [
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        "mean_pct": 0.06666666666666667,
+        "min_pct": 0.0,
+        "max_pct": 0.25
+      },
+      "known_change_pair": {
+        "correct": 1,
+        "n": 6000,
+        "per_seed_correct": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "mean_pct": 0.016666666666666666,
+        "min_pct": 0.0,
+        "max_pct": 0.08333333333333333
+      },
+      "known_long": {
+        "correct": 239,
+        "n": 6000,
+        "per_seed_correct": [
+          51,
+          40,
+          48,
+          45,
+          55
+        ],
+        "mean_pct": 3.9833333333333334,
+        "min_pct": 3.3333333333333335,
+        "max_pct": 4.583333333333333
+      }
+    },
+    "rule_first_go": {
+      "held_swap_pair": {
+        "correct": 1200,
+        "n": 1200,
+        "per_seed_correct": [
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_change_pair": {
+        "correct": 1200,
+        "n": 1200,
+        "per_seed_correct": [
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_query_pair": {
+        "correct": 1200,
+        "n": 1200,
+        "per_seed_correct": [
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_both_orders": {
+        "correct": 1200,
+        "n": 1200,
+        "per_seed_correct": [
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "held_long": {
+        "correct": 603,
+        "n": 1200,
+        "per_seed_correct": [
+          603
+        ],
+        "mean_pct": 50.25,
+        "min_pct": 50.25,
+        "max_pct": 50.25
+      },
+      "move_twice": {
+        "correct": 0,
+        "n": 597,
+        "per_seed_correct": [
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "move_then_wish": {
+        "correct": 603,
+        "n": 603,
+        "per_seed_correct": [
+          603
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "order_6_pair": {
+        "correct": 0,
+        "n": 597,
+        "per_seed_correct": [
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "order_9_pair": {
+        "correct": 0,
+        "n": 597,
+        "per_seed_correct": [
+          0
+        ],
+        "mean_pct": 0.0,
+        "min_pct": 0.0,
+        "max_pct": 0.0
+      },
+      "known_swap_pair": {
+        "correct": 1200,
+        "n": 1200,
+        "per_seed_correct": [
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "known_change_pair": {
+        "correct": 1200,
+        "n": 1200,
+        "per_seed_correct": [
+          1200
+        ],
+        "mean_pct": 100.0,
+        "min_pct": 100.0,
+        "max_pct": 100.0
+      },
+      "known_long": {
+        "correct": 628,
+        "n": 1200,
+        "per_seed_correct": [
+          628
+        ],
+        "mean_pct": 52.333333333333336,
+        "min_pct": 52.333333333333336,
+        "max_pct": 52.333333333333336
+      }
+    }
+  },
+  "paired_ce_jepa_minus_ce_pp": {
+    "held_swap_pair": [
+      2.1667,
+      1.25,
+      -0.9167,
+      0.0833,
+      0.3333
+    ],
+    "held_change_pair": [
+      4.75,
+      4.5,
+      -4.25,
+      2.0,
+      -1.4167
+    ],
+    "held_query_pair": [
+      2.25,
+      1.1667,
+      -1.0833,
+      -0.0833,
+      0.0833
+    ],
+    "held_both_orders": [
+      1.1667,
+      0.5833,
+      -0.5,
+      0.0833,
+      -0.1667
+    ],
+    "held_long": [
+      0.5833,
+      -0.25,
+      -3.6667,
+      0.6667,
+      -2.6667
+    ],
+    "move_twice": [
+      -2.0101,
+      -2.8476,
+      -3.1826,
+      -1.1725,
+      -3.8526
+    ],
+    "move_then_wish": [
+      3.1509,
+      2.3217,
+      -4.1459,
+      2.4876,
+      -1.4925
+    ],
+    "order_6_pair": [
+      0.0,
+      -3.3501,
+      -4.5226,
+      -1.5075,
+      -6.7002
+    ],
+    "order_9_pair": [
+      -0.1675,
+      -6.5327,
+      -8.5427,
+      -2.5126,
+      -13.2328
+    ],
+    "known_swap_pair": [
+      0.1667,
+      0.5833,
+      -0.5,
+      -0.1667,
+      0.0
+    ],
+    "known_change_pair": [
+      0.9167,
+      2.9167,
+      -1.8333,
+      -0.3333,
+      -0.75
+    ],
+    "known_long": [
+      1.0,
+      -2.8333,
+      -2.5833,
+      -2.8333,
+      -5.9167
+    ]
+  }
+}

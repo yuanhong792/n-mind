@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小王最后在哪儿？｜JEPA 连续状态实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#173639;font:16px/1.7 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}main{max-width:1080px;margin:auto;padding:32px 32px 70px}header{padding:0 0 25px}.top,.tools,.line,.leg{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.top,.line,.leg{justify-content:space-between}.top{font-size:12px;color:#186b62;letter-spacing:1.5px;font-weight:bold}.top span:first-child:before{content:"";display:inline-block;background:#197c70;width:10px;height:10px;border-radius:50%;margin-right:8px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4.4vw,48px);line-height:1.35;margin:20px 0 4px;letter-spacing:-1px}h2{font-size:22px;line-height:1.5}h3{font-size:16px}.lead{color:#486266;font-size:17px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);background:#113d40;color:white;overflow:hidden;border-radius:14px;margin:23px 0 12px}.metrics>div{padding:18px 24px;border-right:1px solid #366063}.metrics b{display:block;color:#91e1c7;font:600 39px/1.4 Arial,sans-serif;letter-spacing:-1px}.metrics>div:last-child b{color:#ffbc8c}.metrics small{color:#c6dbd9}small,.note{font-size:13px;color:#536a6e}section{border-top:1px solid #c4d0cb;padding:23px 0 28px}.n{font:600 14px/1.2 monospace;color:#147369;margin-right:10px}.tools{margin-top:12px}button,select,input{font:inherit;color:inherit}select,button{background:white;font-size:14px;border:1px solid #b5c8c2;border-radius:7px;padding:7px 12px;cursor:pointer;line-height:1.45}button:hover:not(:disabled){border-color:#13665c}button[aria-pressed=true],.primary{background:#12695e;color:#fff;border-color:#12695e}button:disabled{opacity:.45;cursor:default}input{accent-color:#117266}label{font-size:14px}button:focus-visible,select:focus-visible{outline:3px solid #56c2af;outline-offset:2px}
+.lab{display:grid;grid-template-columns:1fr 1.03fr;gap:14px;margin:15px 0 12px}.card{border:1px solid #d4dfdb;border-radius:12px;padding:18px;background:white;min-width:0}.card h3{margin-bottom:8px}.event{display:grid;grid-template-columns:30px 1fr auto;align-items:center;padding:6px 8px;border-bottom:1px solid #edf0ee;font-size:16px}.event span{color:#5e7778;font:13px/1.5 monospace}.event i{font-size:12px;font-style:normal;color:#517873}.event.here{background:#dff1e9;color:#0d574e;font-weight:bold;border-radius:6px}.event.wait{opacity:.42}.event.intent{border-left:3px solid #e79e4c}.event.ordinary{border-left:3px solid transparent}.pred{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #e6ebe8;padding:9px 0}.pred b{color:#116c5c;font-size:21px}.pred.wrong b{color:#b0491f}.pred strong{font-size:15px}.pred small{min-width:95px;text-align:right}.memory{margin-top:15px;display:grid;grid-template-columns:124px 1fr;align-items:center;gap:16px}.memory canvas{width:124px;height:124px;border-radius:5px;image-rendering:pixelated}.micro{color:#51716e;font-size:13px}.call{background:#e3eeea;border-radius:8px;padding:12px 15px;font-size:14px;margin-top:14px}.explain{margin-top:8px}details{margin-top:13px}summary{color:#14685d;cursor:pointer;font-weight:600}#manualLog{max-height:115px;overflow:auto}.tbl{overflow:auto;border:1px solid #d4dfdb;background:white;border-radius:10px;margin:14px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;text-align:right}th,td{padding:10px 14px;border-bottom:1px solid #e5eae8}th:first-child{text-align:left}thead{background:#e8efeb;color:#45625d}.pop{background:#dff2eb;color:#0f5d52;font-weight:700}tr:last-child>*{border-bottom:0}td{font-variant-numeric:tabular-nums}.bars{display:grid;gap:9px;margin:17px 0}.bar{display:grid;grid-template-columns:60px 1fr 85px;align-items:center;gap:14px}.bar b{text-align:right}.track{height:12px;background:#dde6e2;border-radius:3px}.track span{height:100%;display:block;background:#218474;border-radius:3px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cols p{color:#415e60;font-size:15px;margin-top:5px}footer{border-top:1px solid #c4d0cb;padding-top:14px}
+@media(max-width:760px){main{padding:19px 14px 40px}.metrics,.lab,.cols{grid-template-columns:1fr}.metrics>div{border-right:0;border-bottom:1px solid #376467;display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 15px}.metrics b{font-size:30px;grid-column:2;grid-row:1/3}.metrics small{grid-column:1;font-size:12px}.lead{font-size:15px}.card{padding:14px}h2{font-size:20px}.tools{gap:7px}button,select{font-size:13px;padding:7px 9px}.top{gap:4px;font-size:11px}.memory{grid-template-columns:98px 1fr;gap:12px}.memory canvas{width:98px;height:98px}th,td{padding:9px}.pred small{min-width:auto}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="top"><span>JEPA &nbsp; / &nbsp; 中文微型实验 &nbsp; 02</span><span>独立 CPU 实验 · 2026.12.24</span></div>
+<h1>小王最后在哪儿？</h1>
+<p class="lead">小王投奔小雨。小雨后来去了天津。小王会留在原地，还是也到了天津？</p>
+<div class="metrics">
+<div>主模型可训练参数<b>23,072</b><small>原模型为 26,305 个</small></div>
+<div>三人全程答对<b>100%</b><small>512 个故事 × 5 次初始化</small></div>
+<div>只在投奔时关闭读取<b>0.03%</b><small>追加模型 · 倒序成对答对 2 / 6,000</small></div>
+</div>
+<p class="note">主模型跟踪直接移动。追加模型用 23,136 个参数学习“投奔”。两者都用 4 KiB 状态逐句更新。成绩限于受控中文句式与已知词汇。</p>
+</header>
+<section>
+<div class="line"><h2><span class="n">01</span>看模型怎样更新记忆</h2>
+<label>随机种子 <select id="seed"><option>11</option><option>23</option><option>37</option><option>53</option><option>71</option></select></label>
+</div>
+<p class="explain">在这里，“投奔”表示去对方当时所在的城市，之后两人可以各自离开。切换下列故事，比较两句话的顺序如何影响答案。</p>
+<div class="tools" id="modes"><button>先投奔，后搬走</button><button>先搬走，后投奔</button><button>交换初始位置</button><button>主模型 · 连续移动</button></div>
+<div class="lab">
+<div class="card">
+<div class="line"><h3>输入事件</h3><small id="index"></small></div><div id="history"></div>
+<div class="tools"><button id="restart">回到前三句</button><button id="step" class="primary">读下一句</button><button id="finish">读完</button></div>
+<div class="tools"><button id="other">下一组故事</button><label id="ablation"><input id="cut" type="checkbox"> 只在“投奔”时关闭读取</label></div>
+</div>
+<div class="card">
+<div class="line"><h3>只用当前记忆回答</h3><small id="size"></small></div>
+<div id="answers" aria-live="polite"></div>
+<div class="memory"><canvas id="matrix" width="160" height="160" aria-label="32 乘 32 的记忆矩阵"></canvas><div>
+<b>32 × 32 记忆矩阵</b><p class="micro">每格对应一个实际浮点数。绿色为正，橙色为负，深色接近零。</p><p class="micro" id="write"></p>
+</div></div>
+</div></div>
+<p class="call" id="result"></p>
+<details><summary>自己添加事件、保存或恢复记忆</summary>
+<p class="note">先让模型读完当前故事，然后可以给三个人追加事件。保存只复制矩阵。恢复后不重读原文。切换模型、故事或开关会重新运行并清除临时存档。</p>
+<div class="tools"><select id="actor" aria-label="人物"></select><select id="verb" aria-label="动作"></select><select id="obj" aria-label="城市或人物"></select><button id="push" class="primary">写入一句</button></div>
+<div class="tools"><button id="save">保存记忆</button><button id="restore">恢复记忆</button><button id="clear">清空记忆</button></div>
+<p id="manualLog" class="note" role="status"></p></details>
+<noscript>请在启用 JavaScript 的浏览器中打开此文件，正文表格可离线阅读。</noscript>
+</section>
+<section>
+<h2><span class="n">02</span>改训练样本，还是改记忆结构？</h2>
+<p class="explain">每次训练固定为 600 步，每步 64 条。原数据中每人最多实际移动一次。重复移动版改写了部分事件和问题，样本总数不变。</p>
+<div class="tbl"><table><thead><tr><th>模型及训练数据</th><th>六句倒序成对</th><th>32 次更新后全对</th><th>全程 33 次检查全对</th></tr></thead><tbody>
+<tr><th>原模型 · 原数据</th><td>0.10%</td><td>3.32%</td><td>0.00%</td></tr>
+<tr><th>原模型 · 重复移动</th><td>97.45%</td><td>80.74%</td><td>26.76%</td></tr>
+<tr class="pop"><th>逐句更新 · 原数据</th><td>100%</td><td>100%</td><td>100%</td></tr>
+<tr class="pop"><th>逐句更新 · 重复移动</th><td>100%</td><td>100%</td><td>100%</td></tr>
+<tr><th>只累加、不覆盖 · 重复移动</th><td>0.00%</td><td>3.91%</td><td>0.00%</td></tr>
+<tr><th>打乱训练目标 · 重复移动</th><td>0.00%</td><td>0.00%</td><td>0.00%</td></tr>
+<tr><th>未训练</th><td>0.00%</td><td>0.00%</td><td>0.00%</td></tr>
+</tbody></table></div>
+<p class="note">第一列每个种子 597 对，两题都答对才计分。后两列每个种子 512 个故事，初始状态检查一次，之后每个事件检查一次，每次都问三个人。5 个种子复用题集。原模型每次可重读全文，逐句模型回答时只能读取矩阵。</p>
+</section>
+<section>
+<h2><span class="n">03</span>哪一步需要过去的状态？</h2>
+<div class="cols" style="margin-top:12px"><div><h3>保存后再恢复</h3><p>交换两人的初始地点，保存两份不同的状态。接下来读完全相同的 16 个事件，只涉及第三个人。原数据训练的逐句模型在 512 对故事、5 个种子中全对。清空记忆后，第一种历史下的单人正确率只有 3.63%。两项指标的分母不同。</p></div><div><h3>句中没有地名</h3><p>追加模型在投奔前后交换顺序的 1,200 对故事上，每个种子都答对了所有人的位置。只在“投奔”时禁用第二个地址的读取后，问投奔者的成对正确率降为 0.03%。训练时也禁用这条通道的对照组为 0%。</p></div></div>
+</section>
+<section>
+<h2><span class="n">04</span>人数增加后，满分消失了</h2>
+<p class="explain">原数据训练的逐句模型处理 128 个额外事件后，每个故事中所有人物的位置都正确才计分。</p>
+<div class="bars" id="bars">
+<div class="bar">3 人<div class="track"><span style="width:100%"></span></div><b>100%</b></div>
+<div class="bar">6 人<div class="track"><span style="width:100%"></span></div><b>100%</b></div>
+<div class="bar">12 人<div class="track"><span style="width:100%"></span></div><b>100%</b></div>
+<div class="bar">18 人<div class="track"><span style="width:99.0625%"></span></div><b>99.06%</b></div>
+<div class="bar">24 人<div class="track"><span style="width:90.2083%"></span></div><b>90.21%</b></div>
+</div><p class="note">追加压力测试，每档 192 个故事 × 5 个种子。24 人时单人正确率仍有 99.54%。另将同一句“想去”重复 256 次，原地点保留率降到 86.67%，其中一个种子只保留了 53 / 144。</p>
+</section>
+<footer class="note">每个模型均从随机权重开始。设计者提供差分写入与可学习的读取通道，模型从带正确终态的样本中学习地址、写入强度与读出。24 个人名、24 个城市、144 种保留搭配。没有验证自由中文理解或跨会话长期学习。页面只在本地计算。</footer>
+</main>
+<script>
+const DATA=@weights@, W=@vocab@, CASES=@cases@, PEOPLE=@people@, GOLD=@gold@;
+const $=id=>document.getElementById(id), btn=[...document.querySelectorAll('#modes button')];
+const mem=()=>new Float32Array(1024);
+let group=0,which=0,P,events,people,M=mem(),index=0,snapshot=null,custom=false,gate=0;
+function load(tag){
+ const p={};for(const [k,s] of Object.entries(DATA[tag]))p[k]=new Float32Array(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer);
+ return p;
+}
+const vector=()=>new Float64Array(32),sig=x=>1/(1+Math.exp(-x));
+function mul(v,L){
+ const n=L.length/v.length,y=new Float64Array(n);
+ for(let i=0;i<v.length;i++)for(let j=0;j<n;j++)y[j]+=v[i]*L[i*n+j];return y;
+}
+function norm(x){const n=Math.sqrt(x.reduce((a,v)=>a+v*v,1e-8));return x.map(v=>v/n)}
+function key(p,t){
+ const [l,r,h]=t.map(i=>p.E.subarray(i*32,i*32+32));
+ const [a,b,w]=mul(r,p.G).map(sig);
+ const u=h.map((v,i)=>v+(l[i]-v)*a),s=h.map((v,i)=>v+(l[i]-v)*b);
+ return {k:norm(mul(u,p.K)),u,s,w,mix:p.U?sig(mul(r,p.U)[0]):0};
+}
+function get(m,k){
+ let v=vector();for(let i=0;i<32;i++)for(let j=0;j<32;j++)v[j]+=m[i*32+j]*k[i];return v;
+}
+function advance(p,m,t,disable=false){
+ const {k,s,w,mix}=key(p,t),v=mul(s,p.V),old=get(m,k),src=get(m,norm(mul(s,p.K))),g=disable?0:mix;
+ const diff=v.map((a,j)=>w*((1-g)*a+g*src[j]-old[j]));
+ const out=m.slice();for(let i=0;i<32;i++)for(let j=0;j<32;j++)out[i*32+j]+=k[i]*diff[j];return out;
+}
+function answer(p,m,who){
+ const {k,u}=key(p,[who,52,53]),h=mul([...u,...get(m,k)],p.A).map(Math.tanh),z=mul(h,p.B);
+ let best=1e12,city=24;
+ for(let c=24;c<48;c++){let e=0;for(let i=0;i<32;i++)e+=(z[64+i]-p.ema[32*c+i])**2;if(e<best){best=e;city=c;}}
+ return city;
+}
+const textOf=x=>x.map(i=>W[i]).join('');
+function options(id,values){$(id).innerHTML=values.map(v=>'<option value="'+v+'">'+W[v]+'</option>').join('');$(id).value=String(values[0]);}
+function choices(){options('obj',+$('verb').value===54?people.filter(t=>t!==+$('actor').value):Array.from({length:24},(_,i)=>24+i))}
+function eat(t){M=advance(P,M,t,t[1]===54&&$('cut').checked);gate=key(P,t).w}
+function paint(){
+ const ctx=$('matrix').getContext('2d');
+ ctx.fillStyle='#102d37';ctx.fillRect(0,0,160,160);
+ for(let i=0;i<1024;i++){ctx.fillStyle=(M[i]>0?'rgba(92,235,186,':'rgba(255,155,76,')+Math.min(1,Math.abs(M[i])*.85)+')';ctx.fillRect(i%32*5,Math.floor(i/32)*5,4,4)}
+}
+function render(){
+ btn.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===which)));
+ $('history').innerHTML=events.map((t,i)=>'<div class="event '+(i===index-1&&!custom?'here':i>=index?'wait':'')+(t[1]===54?' intent':' ordinary')+'"><span>0'+(i+1)+'</span>'+textOf(t)+'<i>'+(i<index?'已读':'待输入')+'</i></div>').join('');
+ $('index').textContent=which===3?'上轮回归题':'故事 '+(group+1)+' / 24';
+ $('size').textContent=which===3?'23,072 个参数':'23,136 个参数';
+ const useGold=index===events.length&&!custom,truth=which===3?[47,35,42]:GOLD[group][which];
+ const ans=people.map(p=>answer(P,M,p));
+ $('answers').innerHTML=people.map((t,i)=>'<div class="pred '+(useGold&&truth[i]!==ans[i]?'wrong':'')+'"><strong>'+W[t]+'</strong><b>'+W[ans[i]]+'</b><small>'+(useGold?'应为 '+W[truth[i]]:'模型预测')+'</small></div>').join('');
+ $('result').textContent=custom?'已切换到手动操作。预测只读取当前矩阵。记忆为空时，模型依然会在 24 个城市中选一个。':useGold?(ans.every((a,i)=>a===truth[i])?'三个人的位置都答对了。':'出现了预测错误。')+' '+(which===3?'同一个人连续两次去了不同城市，最后一次实际移动决定当前位置。':$('cut').checked?'这里只关掉投奔时查询对方位置的通道。可以取消勾选比较。':'试着切换前两种顺序，观察'+W[people[0]]+'的城市有没有跟着变。'):'目前只读入前 '+index+' 句，预测不使用后面的事件。';
+ $('step').disabled=$('finish').disabled=index>=events.length||custom;
+ $('push').disabled=index!==events.length;
+ $('save').disabled=$('clear').disabled=index!==events.length;
+ $('restore').disabled=!snapshot;
+ $('other').disabled=which===3;
+ $('ablation').hidden=which===3;
+ $('write').textContent=gate===null?'当前状态占 4,096 字节。':'最近一句的写入系数为 '+gate.toFixed(3)+'。';
+ paint()
+}
+function reset(n=6){
+ const basic=which===3;
+ P=load((basic?'state_original':'indirect')+$('seed').value);
+ people=basic?[20,4,8]:PEOPLE[group];
+ events=basic?[[20,48,33],[35,49,4],[42,49,8],[20,50,32],[8,51,45],[20,50,47]]:CASES[group][which];
+ M=mem();snapshot=null;custom=false;index=0;gate=null;
+ $('manualLog').textContent='';
+ options('actor',people); options('verb',basic?[50,51]:[50,51,54]);choices();
+ while(index<n)eat(events[index++]);render()
+}
+btn.forEach((b,i)=>b.onclick=()=>{which=i;$('cut').checked=false;reset()});
+$('seed').onchange=$('cut').onchange=()=>reset();
+$('restart').onclick=()=>reset(3);
+$('step').onclick=()=>{if(index<events.length)eat(events[index++]);render()};
+$('finish').onclick=()=>{while(index<events.length)eat(events[index++]);render()};
+$('other').onclick=()=>{group=(group+1)%24;reset()};
+$('verb').onchange=$('actor').onchange=choices;
+$('push').onclick=()=>{const t=['actor','verb','obj'].map(k=>+$(k).value);eat(t);custom=true;$('manualLog').textContent='最新输入为“'+textOf(t)+'”。';render()};
+$('save').onclick=()=>{snapshot=M.slice();$('manualLog').textContent='已复制 4,096 字节，存档只包含矩阵。';render()};
+$('restore').onclick=()=>{if(snapshot){M=snapshot.slice();custom=true;gate=null;$('manualLog').textContent='已从存档恢复。';render()}};
+$('clear').onclick=()=>{M=mem();custom=true;gate=null;$('manualLog').textContent='记忆已清空。';render()};
+reset();
+</script></body></html>
